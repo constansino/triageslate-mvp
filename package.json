@@ -1,0 +1,16 @@
+{
+  "name": "triageslate-mvp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.63.0"
+  },
+  "dependencies": {
+    "jsonrepair": "^3.13.3"
+  }
+}
